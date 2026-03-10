@@ -1,0 +1,15 @@
+[general]
+caption_extension = ".txt"
+batch_size = 1
+num_repeats = 1
+enable_bucket = true
+bucket_no_upscale = false
+
+[[datasets]]
+video_directory = "/home/me/claude_sandbox/datasets/hondo_v1"
+cache_directory = "/home/me/claude_sandbox/datasets/hondo_v1/cache"
+resolution = [768, 432]   # [W, H]
+frame_extraction = "head"
+target_frames = [121] # 121 frames
+source_fps = 25.0
+target_fps = 25.0
